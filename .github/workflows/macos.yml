@@ -144,6 +144,7 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: WaveHub-${{ steps.ver.outputs.ver }}-macos-universal
           path: |
             dist/v*/WaveHub-*-macos-universal.dmg

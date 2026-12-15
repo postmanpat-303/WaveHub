@@ -79,5 +79,6 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: wavehub-flatpak
           path: WaveHub-*-linux-x86_64.flatpak
