@@ -336,6 +336,7 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 7
           name: WaveHub-${{ steps.ver.outputs.ver }}-windows-x64
           path: dist/v*/*
           if-no-files-found: error
@@ -343,6 +344,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
+          retention-days: 7
           name: explorer-screenshots
           path: ${{ runner.temp }}/explorer-*.png
           if-no-files-found: warn
